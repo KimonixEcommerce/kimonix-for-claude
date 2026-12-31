@@ -11,7 +11,7 @@
   "repository": "https://github.com/KimonixEcommerce/kimonix-for-claude",
   "license": "MIT",
   "keywords": ["ecommerce", "shopify", "store", "merchandising", "inventory", "orders", "products", "reports"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://ai.kimonix.com/docs",
   "supportUrl": "https://www.kimonix.com/contact",
   "privacyPolicyUrl": "https://www.kimonix.com/privacy-policy",
