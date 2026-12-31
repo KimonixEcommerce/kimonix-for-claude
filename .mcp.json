@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kimonix": {
+      "type": "http",
+      "url": "https://ai.kimonix.com/mcp"
+    }
+  }
+}
